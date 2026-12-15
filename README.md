@@ -1,4 +1,4 @@
-# Zkj
+# 中关村科金
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,88 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Zkj is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
-- https://zkj.com
+中关村科金得助智能是一家领先的企业级人工智能平台公司，提供大模型平台、云呼叫中心、知识助手、智能客服、智能外呼、智能陪练、智能质检、智能音视频、海外全语种客服系统等产品，已服务超过2000家行业头部企业，覆盖金融、政务、制造、交通、汽车及企业出海等十余个重点行业与场景，规模与口碑在行业中处于领先地位。
+
+**Areas:** Company
+
+## 中关村科金 on APIs.io
+
+Everything profiled for 中关村科金 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zkj/](https://apis.io/providers/zkj/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ZKJ API](https://apis.io/apis/zkj/zkj-api/) — 中关村科金得助智能是一家领先的企业级人工智能平台公司，提供大模型平台、云呼叫中心、知识助手、智能客服、智能外呼、智能陪练、智能质检、智能音视频、海外全语种客服系统等产品。
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [中关村科金 Domain Security](https://apis.io/security/zkj/zkj-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zkj.com)
+- [Trust centre](https://www.zkj.com/solution/trust)
+- [Privacy policy](https://www.zkj.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 7.2** — minimal · rubric 0.27.0 · scored 2026-12-15
+
+| Facet | Score |
+|---|---|
+| Discoverability | 35.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 18.4 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zkj/](https://apis.io/providers/zkj/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 中关村科金: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zkj/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
